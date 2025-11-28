@@ -38,7 +38,7 @@ const Footer = () => {
               </div>
             </div>
             <div className=" max-w-[280px]  md:max-w-[320px]">
-              <div>Company Address</div>
+              <div className=" text-[14.5px] text-white">Company Address</div>
               <div>
                 Ground Floor, Office Number 82, Bari Kehda Aonla, Nearby Shri
                 Mata Vaishno Devi Courier Service World, Bareilly, Uttar Pradesh
@@ -109,7 +109,7 @@ const Footer = () => {
             </div>
 
             <div className="w-full">
-              <div>Company Address</div>
+              <div className=" text-[14.5px] text-white">Company Address</div>
               <div>
                 Ground Floor, Office Number 82, Bari Kehda Aonla, Nearby Shri
                 Mata Vaishno Devi Courier Service World, Bareilly, Uttar Pradesh
