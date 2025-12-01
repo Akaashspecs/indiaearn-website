@@ -58,10 +58,13 @@ const Footer = () => {
               </div>
             </div>
             <div className="text-[14.5px] text-white pl-6 sm:pl-0 lg:hidden block">
-              <div className=" ">Download Our India Earns App:</div>
-              <div className="bg-blue-500 w-fit px-2 py-1 rounded-sm mt-1">
+              <div className="mb-2 ">Download Our India Earns App:</div>
+              <a
+                href="/india-earn.apk"
+                className="bg-blue-500 w-fit px-2 py-1 rounded-sm mt-1"
+              >
                 Download App
-              </div>
+              </a>
             </div>
           </div>
 
@@ -84,12 +87,15 @@ const Footer = () => {
               </div>
               <div className="grow flex-1 flex justify-end ">
                 <div>
-                  <div className="text-[14.5px] text-white">
+                  <div className="text-[14.5px] text-white mb-2">
                     Download Our India Earns App:
                   </div>
-                  <div className="bg-blue-500 w-fit px-2 py-1 rounded-sm mt-1">
+                  <a
+                    href="/india-earn.apk"
+                    className="bg-blue-500 w-fit px-2 py-1 rounded-sm mt-1"
+                  >
                     Download App
-                  </div>
+                  </a>
                 </div>
               </div>
             </div>

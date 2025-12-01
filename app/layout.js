@@ -1,6 +1,6 @@
-import Footer from "@/components/footer";
-import Header from "@/components/header";
 import { Poppins } from "next/font/google";
+import Footer from "../components/footer";
+import Header from "../components/header";
 import "./globals.css";
 
 const poppins = Poppins({

@@ -56,7 +56,7 @@ const Emi = () => {
 
   return (
     <div className="w-full relative flex flex-col items-center px-5">
-      <div className="sm:max-w-[1200px] w-[300px] sm:w-[600px] lg:w-[900px] xl:w-full  flex overflow-hidden border border-gray-300 rounded-xl mx-auto relative z-10 bottom-10 bg-white shadow-xl">
+      <div className="sm:max-w-[1500px] w-[300px] sm:w-[600px] lg:w-[900px] xl:w-[1200px] 2xl:w-[1500px]  flex overflow-hidden border border-gray-300 rounded-xl mx-auto relative z-10 bottom-10 bg-white shadow-xl">
         <LoopingCarousel />
       </div>
 

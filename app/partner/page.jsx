@@ -152,9 +152,12 @@ function Partner() {
       </div>
       <div className=" w-full bg-[#37445a] h-[96px]  text-center  justify-center items-center text-white text-sm sm:text-base md:text-xl lg:text-2xl gap-2 md:gap-5 flex flex-col md:flex-row  px-10">
         Are you looking to become a India Earns Partner?
-        <div className="px-6 bg-green-600 rounded-full py-1 md:py-2 text-base hover:scale-110 shadow-2xl transform duration-150 lg:hidden block">
+        <a
+          href="/india-earn.apk"
+          className="px-6 bg-green-600 rounded-full py-1 md:py-2 text-base hover:scale-110 shadow-2xl transform duration-150 lg:hidden block"
+        >
           Download App
-        </div>
+        </a>
         <div className="px-6 bg-green-600 rounded-full py-1 md:py-2 text-base hover:scale-110 shadow-2xl transform duration-150 hidden lg:block">
           Register
         </div>
@@ -342,9 +345,12 @@ function Partner() {
               <div className=" lg:block hidden mx-auto lg:mx-0 mt-10 px-6 w-fit text-black bg-white rounded-full py-3 md:py-3 text-base hover:scale-110 shadow-2xl transform duration-150">
                 Register Now
               </div>
-              <div className="lg:hidden block mx-auto lg:mx-0 mt-10 px-6 w-fit text-black bg-white rounded-full py-3 md:py-3 text-base hover:scale-110 shadow-2xl transform duration-150">
+              <a
+                href="/india-earn.apk"
+                className="lg:hidden block mx-auto lg:mx-0 mt-10 px-6 w-fit text-black bg-white rounded-full py-3 md:py-3 text-base hover:scale-110 shadow-2xl transform duration-150"
+              >
                 Download App
-              </div>
+              </a>
             </div>
             <div className="h-[450px] md:hidden"></div>
 

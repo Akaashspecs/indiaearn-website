@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MdOutlineFileDownload } from "react-icons/md";
 
 const Features = () => {
   const data = [
@@ -42,11 +43,11 @@ const Features = () => {
             Top Banks and financial Institutions
           </span>
         </div>
-        <div className="flex max-w-[1000px] mx-auto flex-row flex-wrap items-center justify-center gap-5 ">
+        <div className="flex  max-w-[1000px] mx-auto flex-row flex-wrap items-center justify-center gap-5 ">
           {data.map((item) => (
             <div
               key={item.text}
-              className="h-[120px] sm:h-[150px] w-[150px] shadow-md flex flex-col justify-center items-center rounded-md"
+              className="h-[120px] hover:scale-110 hover:shadow-lg duration-300 sm:h-[150px] w-[150px] shadow-md flex flex-col justify-center items-center rounded-md"
             >
               <div
                 className={`${item.color} h-[60px] w-[60px] rounded-md p-1 `}
@@ -66,6 +67,12 @@ const Features = () => {
         </div>
         <div className="block lg:hidden mt-4 w-full text-center mt-10">
           Download Our <span className="font-semibold">App:</span>
+          <a
+            href="/india-earn.apk"
+            className="flex justify-center items-center gap-2 bg-blue-500 text-white px-3 py-2 rounded-lg mt-2 w-fit mx-auto"
+          >
+            Download Now <MdOutlineFileDownload />
+          </a>
         </div>
       </div>
     </div>

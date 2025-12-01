@@ -16,8 +16,8 @@ const imageAssets = [
 
 // Configuration
 const TOTAL_IMAGES = imageAssets.length;
-const VISIBLE_COUNT = 8;
-const IMAGE_WIDTH = 1200 / VISIBLE_COUNT; // 150px per image
+const VISIBLE_COUNT = 10;
+const IMAGE_WIDTH = 1500 / VISIBLE_COUNT; // 150px per image
 const INTERVAL_TIME = 3000; // 3 seconds per transition
 
 const LoopingCarousel = () => {

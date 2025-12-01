@@ -13,13 +13,13 @@ const Testimonials = () => {
   const testimonials = [
     {
       name: "Yash",
-      date: "22 Aug 2022",
+
       message:
         "I had taken my personal loan from Tata Capital and executive Nitu Chauhan supported her best throughout the process. The approval was quick and with a good rate of interest.",
     },
     {
       name: "Goutham N",
-      date: "22 Feb 2022",
+
       message:
         "I got a call from Sapna Motwani who explained the Standard Chartered Credit Card so well. My card got approved in no time. Excellent support throughout!",
     },
@@ -31,13 +31,13 @@ const Testimonials = () => {
     },
     {
       name: "Kiran Kumar",
-      date: "16 Oct 2021",
+
       message:
         "Would like to appreciate Mr. Manjeet Dahiya for taking accountability and staying connected through every query. Great job and excellent service!",
     },
     {
       name: "Bhanu Naidu",
-      date: "11 Dec 2019",
+
       message:
         "I applied for a personal loan on India Earns. Manish Sharma was knowledgeable and efficient — great follow-ups and excellent communication. Highly recommended!",
     },
@@ -77,7 +77,7 @@ const Testimonials = () => {
                     </p>
                     <div className="border-t pt-3 mt-auto">
                       <p className="font-semibold text-[#4eb543]">{t.name}</p>
-                      <p className="text-sm text-gray-500">{t.date}</p>
+
                       <div className="flex mt-1">
                         {[...Array(5)].map((_, i) => (
                           <span key={i} className="text-yellow-400">

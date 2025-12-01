@@ -89,7 +89,7 @@ const PrivacyPolicy = ({ setPrivacyPageOpen }) => {
         </div>
 
         <div className="text-[14px] text-gray-700 mt-4">
-          At India Earns Money, we deeply value your trust and are committed to
+          At India Earns, we deeply value your trust and are committed to
           protecting your personal and financial information. This Privacy
           Policy explains how we collect, use, store, and safeguard your data
           when you use our services.
